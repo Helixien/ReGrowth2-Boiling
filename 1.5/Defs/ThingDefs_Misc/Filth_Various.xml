@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<ThingDef ParentName="RG_BaseFilthLeaves">
+		<defName>RG_Filth_LeavesBoilingTree</defName>
+		<label>birch leaves</label>
+		<graphicData>
+			<texPath>Things/Filth/LeavesBoilingBirch</texPath>
+		</graphicData>
+		<filth Inherit="False">
+			<disappearsInDays>5~10</disappearsInDays>
+			<cleaningWorkToReduceThickness>35</cleaningWorkToReduceThickness>
+			<rainWashes>false</rainWashes>
+		</filth>
+	</ThingDef>
+</Defs>

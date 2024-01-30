@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+	<!-- ================ Boiling weather fog mote size ================ -->
+	<Operation Class="ModSettingsFramework.PatchOperationSliderFloat">
+		<label>Tweak boiling rain smoke splashes size</label>
+		<tooltip>Adjust the boiling rain smoke splashes size</tooltip>
+		<id>RG_BoilingRainFogSplashesSize</id>
+		<order>10</order>
+		<xpath>Defs/WeatherDef[defName="RG_BoilingRain" or defName="RG_BoilingDrizzle" or defName="RG_BoilingFoggyRain" or defName="RG_BoilingRainyThunderstorm"]/modExtensions/li[@Class="ReGrowthCore.WeatherExtension_FogMotes"]/fogSize</xpath>
+		<range>0~3</range>
+		<defaultValue>0.5</defaultValue>
+	</Operation>
+	<!-- ================ Boiling weather fog spawn rate ================ -->
+	<Operation Class="ModSettingsFramework.PatchOperationSliderFloat">
+		<label>Tweak boiling rain smoke spawn rate</label>
+		<tooltip>Adjust the boiling rain smoke splashes spawn rate</tooltip>
+		<id>RG_BoilingRainFogSpawnRate</id>
+		<order>20</order>
+		<xpath>Defs/WeatherDef[defName="RG_BoilingRain" or defName="RG_BoilingDrizzle" or defName="RG_BoilingFoggyRain" or defName="RG_BoilingRainyThunderstorm"]/modExtensions/li[@Class="ReGrowthCore.WeatherExtension_FogMotes"]/fogSpawnRate</xpath>
+		<range>0~3</range>
+		<defaultValue>0.5</defaultValue>
+	</Operation>
+</Patch>

@@ -1,0 +1,259 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+	<!--=============== Boiling Drizzle ==============-->
+	<WeatherDef>
+		<defName>RG_BoilingDrizzle</defName>
+		<label>boiling drizzle</label>
+		<description>Very fine but prominent boiling rain which makes people and animals suffer from light burn damage, slightly reduces ranged weapon accuracy and movement speed.</description>
+		<temperatureRange>0~100</temperatureRange>
+		<windSpeedFactor>1.0</windSpeedFactor>
+		<accuracyMultiplier>0.9</accuracyMultiplier>
+		<favorability>Neutral</favorability>
+		<perceivePriority>1</perceivePriority>
+		<weatherThought>RG_Wet</weatherThought>
+		<rainRate>0.5</rainRate>
+		<moveSpeedMultiplier>0.9</moveSpeedMultiplier>
+		<ambientSounds>
+			<li>RG_Ambient_Drizzle</li>
+		</ambientSounds>
+		<overlayClasses>
+			<li>VFECore.WeatherOverlay_Custom</li>
+		</overlayClasses>
+		<commonalityRainfallFactor>
+			<points>
+				<li>(0, 0)</li>
+				<li>(1300, 1)</li>
+				<li>(4000, 3.0)</li>
+			</points>
+		</commonalityRainfallFactor>
+		<skyColorsDay>
+			<sky>(0.8,0.8,0.8)</sky>
+			<shadow>(0.92,0.92,0.92)</shadow>
+			<overlay>(0.7,0.7,0.7)</overlay>
+			<saturation>0.9</saturation>
+		</skyColorsDay>
+		<skyColorsDusk>
+			<sky>(1,1,1)</sky>
+			<shadow>(0.92,0.92,0.92)</shadow>
+			<overlay>(0.6,0.6,0.6)</overlay>
+			<saturation>0.9</saturation>
+		</skyColorsDusk>
+		<skyColorsNightEdge>
+			<sky>(0.35,0.40,0.45)</sky>
+			<shadow>(0.92,0.92,0.92)</shadow>
+			<overlay>(0.5,0.5,0.5)</overlay>
+			<saturation>0.9</saturation>
+		</skyColorsNightEdge>
+		<skyColorsNightMid>
+			<sky>(0.35,0.40,0.45)</sky>
+			<shadow>(0.92,0.92,0.92)</shadow>
+			<overlay>(0.5,0.5,0.5)</overlay>
+			<saturation>0.9</saturation>
+		</skyColorsNightMid>
+		<modExtensions>
+			<li Class="VFECore.WeatherOverlayExtension">
+				<overlayPath>Weather/DrizzleRainWorldOverlay</overlayPath>
+				<copyPropertiesFrom>Weather/RainOverlayWorld</copyPropertiesFrom>
+				<worldOverlayPanSpeed1>0.015</worldOverlayPanSpeed1>
+				<worldPanDir1>(-0.25, -1)</worldPanDir1>
+				<worldOverlayPanSpeed2>0.022</worldOverlayPanSpeed2>
+				<worldPanDir2>(-0.24, -1)</worldPanDir2>
+			</li>
+			<li Class="ReGrowthCore.WeatherExtension_FogMotes">
+				<fogSize>0.5</fogSize>
+				<fogSpawnRate>0.5</fogSpawnRate>
+			</li>
+		</modExtensions>
+	</WeatherDef>
+	<!--=============== Boiling Rain ==============-->
+	<WeatherDef>
+		<defName>RG_BoilingRain</defName>
+		<label>boiling rain</label>
+		<description>Boiling Rain makes people and animals suffer from burn damage, reduces the accuracy of ranged weapons, extinguishes fire, and slows people down.</description>
+		<temperatureRange>0~100</temperatureRange>
+		<windSpeedFactor>1.5</windSpeedFactor>
+		<accuracyMultiplier>0.8</accuracyMultiplier>
+		<favorability>Neutral</favorability>
+		<perceivePriority>1</perceivePriority>
+		<weatherThought>SoakingWet</weatherThought>
+		<rainRate>1</rainRate>
+		<moveSpeedMultiplier>0.9</moveSpeedMultiplier>
+		<ambientSounds>
+			<li>Ambient_Rain</li>
+		</ambientSounds>
+		<overlayClasses>
+			<li>WeatherOverlay_Rain</li>
+			<li>ReGrowthCore.WeatherOverlay_FogMotes</li>
+		</overlayClasses>
+		<commonalityRainfallFactor>
+			<points>
+				<li>(0, 0)</li>
+				<li>(1300, 1)</li>
+				<li>(4000, 3.0)</li>
+			</points>
+		</commonalityRainfallFactor>
+		<!-- Colors are Overcast -->
+		<skyColorsDay>
+			<sky>(0.8,0.8,0.8)</sky>
+			<shadow>(0.92,0.92,0.92)</shadow>
+			<overlay>(0.7,0.7,0.7)</overlay>
+			<saturation>0.9</saturation>
+		</skyColorsDay>
+		<skyColorsDusk>
+			<sky>(1,1,1)</sky>
+			<shadow>(0.92,0.92,0.92)</shadow>
+			<overlay>(0.6,0.6,0.6)</overlay>
+			<saturation>0.9</saturation>
+		</skyColorsDusk>
+		<skyColorsNightEdge>
+			<sky>(0.35,0.40,0.45)</sky>
+			<shadow>(0.92,0.92,0.92)</shadow>
+			<overlay>(0.5,0.5,0.5)</overlay>
+			<saturation>0.9</saturation>
+		</skyColorsNightEdge>
+		<skyColorsNightMid>
+			<sky>(0.35,0.40,0.45)</sky>
+			<shadow>(0.92,0.92,0.92)</shadow>
+			<overlay>(0.5,0.5,0.5)</overlay>
+			<saturation>0.9</saturation>
+		</skyColorsNightMid>
+		<modExtensions>
+			<li Class="ReGrowthCore.WeatherExtension_FogMotes">
+				<fogSize>0.5</fogSize>
+				<fogSpawnRate>0.5</fogSpawnRate>
+			</li>
+		</modExtensions>
+	</WeatherDef>
+	<!--=============== Boiling Foggy Rain ==============-->
+	<WeatherDef>
+		<defName>RG_BoilingFoggyRain</defName>
+		<label>foggy boiling rain</label>
+		<isBad>true</isBad>
+		<description>Deals burn damage to people and animalsn reduces accuracy and movement speed.</description>
+		<temperatureRange>0~999</temperatureRange>
+		<windSpeedFactor>1.5</windSpeedFactor>
+		<favorability>Neutral</favorability>
+		<perceivePriority>1</perceivePriority>
+		<weatherThought>SoakingWet</weatherThought>
+		<accuracyMultiplier>0.5</accuracyMultiplier>
+		<rainRate>1</rainRate>
+		<moveSpeedMultiplier>0.9</moveSpeedMultiplier>
+		<ambientSounds>
+			<li>Ambient_Wind_Fog</li>
+			<li>Ambient_Rain</li>
+		</ambientSounds>
+		<overlayClasses>
+			<li>WeatherOverlay_Fog</li>
+			<li>WeatherOverlay_Rain</li>
+		</overlayClasses>
+		<commonalityRainfallFactor>
+			<points>
+				<li>(0, 0)</li>
+				<li>(1300, 1)</li>
+			</points>
+		</commonalityRainfallFactor>
+		<!-- Colors are Overcast -->
+		<skyColorsDay>
+			<sky>(0.8,0.8,0.8)</sky>
+			<shadow>(0.92,0.92,0.92)</shadow>
+			<overlay>(0.7,0.7,0.7)</overlay>
+			<saturation>0.9</saturation>
+		</skyColorsDay>
+		<skyColorsDusk>
+			<sky>(1,1,1)</sky>
+			<shadow>(0.92,0.92,0.92)</shadow>
+			<overlay>(0.6,0.6,0.6)</overlay>
+			<saturation>0.9</saturation>
+		</skyColorsDusk>
+		<skyColorsNightEdge>
+			<sky>(0.35,0.40,0.45)</sky>
+			<shadow>(0.92,0.92,0.92)</shadow>
+			<overlay>(0.5,0.5,0.5)</overlay>
+			<saturation>0.9</saturation>
+		</skyColorsNightEdge>
+		<skyColorsNightMid>
+			<sky>(0.35,0.40,0.45)</sky>
+			<shadow>(0.92,0.92,0.92)</shadow>
+			<overlay>(0.5,0.5,0.5)</overlay>
+			<saturation>0.9</saturation>
+		</skyColorsNightMid>
+		<modExtensions>
+			<li Class="ReGrowthCore.WeatherExtension_FogMotes">
+				<fogSize>0.5</fogSize>
+				<fogSpawnRate>0.5</fogSpawnRate>
+			</li>
+		</modExtensions>
+	</WeatherDef>
+	<!--=============== Boiling Thunderstorm ==============-->
+	<WeatherDef>
+		<defName>RG_BoilingRainyThunderstorm</defName>
+		<label>rainy thunderstorm</label>
+		<isBad>true</isBad>
+		<description>The lightning will start fires, but the boiling rain will put it out. The boiling rain also deals burn damage to people and animals, reduces movement speed and shooting accuracy.</description>
+		<temperatureRange>0~999</temperatureRange>
+		<windSpeedFactor>1.5</windSpeedFactor>
+		<windSpeedOffset>1.25</windSpeedOffset>
+		<favorability>Bad</favorability>
+		<perceivePriority>2</perceivePriority>
+		<weatherThought>SoakingWet</weatherThought>
+		<accuracyMultiplier>0.8</accuracyMultiplier>
+		<rainRate>1</rainRate>
+		<moveSpeedMultiplier>0.8</moveSpeedMultiplier>
+		<ambientSounds>
+			<li>Ambient_Wind_Storm</li>
+			<li>Ambient_Rain</li>
+		</ambientSounds>
+		<durationRange>15000~40000</durationRange>
+		<eventMakers>
+			<li>
+				<averageInterval>1200</averageInterval>
+				<eventClass>WeatherEvent_LightningFlash</eventClass>
+			</li>
+			<li>
+				<averageInterval>1200</averageInterval>
+				<eventClass>WeatherEvent_LightningStrike</eventClass>
+			</li>
+		</eventMakers>
+		<overlayClasses>
+			<li>WeatherOverlay_Rain</li>
+		</overlayClasses>
+		<commonalityRainfallFactor>
+			<points>
+				<li>(0, 0)</li>
+				<li>(1300, 1)</li>
+				<li>(4000, 2.0)</li>
+			</points>
+		</commonalityRainfallFactor>
+		<!-- Colors are Overcast -->
+		<skyColorsDay>
+			<sky>(0.8,0.8,0.8)</sky>
+			<shadow>(0.92,0.92,0.92)</shadow>
+			<overlay>(0.7,0.7,0.7)</overlay>
+			<saturation>0.9</saturation>
+		</skyColorsDay>
+		<skyColorsDusk>
+			<sky>(1,1,1)</sky>
+			<shadow>(0.92,0.92,0.92)</shadow>
+			<overlay>(0.6,0.6,0.6)</overlay>
+			<saturation>0.9</saturation>
+		</skyColorsDusk>
+		<skyColorsNightEdge>
+			<sky>(0.35,0.40,0.45)</sky>
+			<shadow>(0.92,0.92,0.92)</shadow>
+			<overlay>(0.5,0.5,0.5)</overlay>
+			<saturation>0.9</saturation>
+		</skyColorsNightEdge>
+		<skyColorsNightMid>
+			<sky>(0.35,0.40,0.45)</sky>
+			<shadow>(0.92,0.92,0.92)</shadow>
+			<overlay>(0.5,0.5,0.5)</overlay>
+			<saturation>0.9</saturation>
+		</skyColorsNightMid>
+		<modExtensions>
+			<li Class="ReGrowthCore.WeatherExtension_FogMotes">
+				<fogSize>0.5</fogSize>
+				<fogSpawnRate>0.5</fogSpawnRate>
+			</li>
+		</modExtensions>
+	</WeatherDef>
+</Defs>
