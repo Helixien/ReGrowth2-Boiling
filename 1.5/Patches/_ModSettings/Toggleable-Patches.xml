@@ -5,6 +5,7 @@
 		<defaultValue>True</defaultValue>
 		<label>Toggle boiling rain damage</label>
 		<id>RG_ToggleBoilingRainDamage</id>
+		<category>RG_BoilingSettings</category>
 		<order>1</order>
 		<operations>
 			<li Class="PatchOperationAdd">
