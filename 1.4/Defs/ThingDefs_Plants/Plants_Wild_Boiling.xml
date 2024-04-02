@@ -76,7 +76,7 @@
 			<fertilityMin>0.05</fertilityMin>
 			<fertilitySensitivity>0.2</fertilitySensitivity>
 			<growDays>15</growDays>
-			<leaflessGraphicPath>Things/Plant/Leafless/BoilingShrubs_Leafless</leaflessGraphicPath>
+			<leaflessGraphicPath>Things/Plant/_Leafless/BoilingShrubs_Leafless</leaflessGraphicPath>
 			<harvestWork>75</harvestWork>
 			<maxMeshCount>4</maxMeshCount>
 			<wildClusterRadius>4</wildClusterRadius>
@@ -188,7 +188,7 @@
 			<fertilitySensitivity>0.5</fertilitySensitivity>
 			<growDays>6</growDays>
 			<leaflessGraphicPath>Things/Plant/BerryPlant_Leafless</leaflessGraphicPath>
-			<immatureGraphicPath>Things/Plant/Immature/BoilberryBush_Immature</immatureGraphicPath>
+			<immatureGraphicPath>Things/Plant/_Immature/BoilberryBush_Immature</immatureGraphicPath>
 			<harvestYield>10</harvestYield>
 			<harvestWork>250</harvestWork>
 			<harvestTag>Standard</harvestTag>
@@ -328,7 +328,7 @@
 			<growDays>20</growDays>
 			<harvestWork>800</harvestWork>
 			<harvestYield>27</harvestYield>
-			<leaflessGraphicPath>Things/Plant/Leafless/TreeBoilingBirch_Leafless</leaflessGraphicPath>
+			<leaflessGraphicPath>Things/Plant/_Leafless/TreeBoilingBirch_Leafless</leaflessGraphicPath>
 		</plant>
 		<comps>
 			<li Class="CompProperties_Spawner">
