@@ -57,7 +57,7 @@
 		</diseases>
 		<terrainsByFertility>
 			<li>
-				<terrain>RG_BoilingSoil</terrain>
+				<terrain>Soil</terrain>
 				<min>-999</min>
 				<max>0.87</max>
 			</li>
