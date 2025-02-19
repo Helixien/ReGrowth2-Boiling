@@ -1,0 +1,46 @@
+ManifestFileVersion: 0
+CRC: 3227356822
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 2b48ef9860ac2aac92f1f2f0b3d289c7
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 7859cd501ea75098bcf7e53f1b477c26
+HashAppended: 0
+ClassTypes:
+- Class: 28
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Data/ReGrowth2-Boiling/Textures/Things/Plant/BoilingGrass/BoilingGrassB.psd
+- Assets/Data/ReGrowth2-Boiling/Textures/Things/Plant/Amitis/AmitisC.psd
+- Assets/Data/2981924439/Textures/Things/Plant/BoilingGrass/BoilingGrassD.psd
+- Assets/Data/2981924439/Textures/Things/Plant/BoilingGrass/BoilingGrassA.psd
+- Assets/Data/2981924439/Textures/Things/Plant/BoilingGrass/BoilingGrassB.psd
+- Assets/Data/2981924439/Textures/Things/Plant/BoilingShrubs/BoilingShrubsB.psd
+- Assets/Data/2981924439/Textures/Things/Plant/Luzinc/LuzincC.psd
+- Assets/Data/ReGrowth2-Boiling/Textures/Things/Plant/Luzinc/LuzincB.psd
+- Assets/Data/2981924439/Textures/Things/Plant/BoilingBrambles/BoilingBramblesA.psd
+- Assets/Data/ReGrowth2-Boiling/Textures/Things/Plant/BoilingBrambles/BoilingBramblesA.psd
+- Assets/Data/2981924439/Textures/Things/Plant/Luzinc/LuzincA.psd
+- Assets/Data/ReGrowth2-Boiling/Textures/Things/Plant/BoilingBrambles/BoilingBramblesB.psd
+- Assets/Data/ReGrowth2-Boiling/Textures/Things/Plant/BoilingShrubs/BoilingShrubsC.psd
+- Assets/Data/2981924439/Textures/Things/Plant/BoilingShrubs/BoilingShrubsC.psd
+- Assets/Data/ReGrowth2-Boiling/Textures/Things/Plant/Luzinc/LuzincC.psd
+- Assets/Data/ReGrowth2-Boiling/Textures/Things/Plant/BoilingShrubs/BoilingShrubsB.psd
+- Assets/Data/ReGrowth2-Boiling/Textures/Things/Plant/Luzinc/LuzincA.psd
+- Assets/Data/ReGrowth2-Boiling/Textures/Things/Plant/BoilingGrass/BoilingGrassD.psd
+- Assets/Data/2981924439/Textures/Things/Plant/BoilingGrass/BoilingGrassC.psd
+- Assets/Data/2981924439/Textures/Things/Plant/BoilingBrambles/BoilingBramblesB.psd
+- Assets/Data/2981924439/Textures/Things/Plant/Luzinc/LuzincB.psd
+- Assets/Data/ReGrowth2-Boiling/Textures/Things/Plant/BoilingGrass/BoilingGrassC.psd
+- Assets/Data/2981924439/Textures/Things/Plant/Amitis/AmitisB.psd
+- Assets/Data/ReGrowth2-Boiling/Textures/Things/Plant/BoilingGrass/BoilingGrassA.psd
+- Assets/Data/2981924439/Textures/Things/Plant/Amitis/AmitisC.psd
+- Assets/Data/ReGrowth2-Boiling/Textures/Things/Plant/BoilingShrubs/BoilingShrubsA.psd
+- Assets/Data/2981924439/Textures/Things/Plant/Amitis/AmitisA.psd
+- Assets/Data/2981924439/Textures/Things/Plant/BoilingShrubs/BoilingShrubsA.psd
+- Assets/Data/ReGrowth2-Boiling/Textures/Things/Plant/Amitis/AmitisB.psd
+- Assets/Data/ReGrowth2-Boiling/Textures/Things/Plant/Amitis/AmitisA.psd
+Dependencies: []

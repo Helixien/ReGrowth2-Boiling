@@ -97,7 +97,7 @@
 		</statBases>
 		<pathCost>15</pathCost>
 		<graphicData>
-			<texPath>Things/Plant/BoilingBramble</texPath>
+			<texPath>Things/Plant/BoilingBrambles</texPath>
 			<drawSize>1.7</drawSize>
 			<graphicClass>Graphic_Random</graphicClass>
 		</graphicData>
