@@ -60,7 +60,7 @@
 	<ThingDef ParentName="PlantBase">
 		<defName>RG_Plant_PurpuraCushion</defName>
 		<label>purpura cushion</label>
-		<description>Wild carpet shrubs with pruple leafs that grows in boiling forests. Shrubs takes a long time to grow, but is very resistant.</description>
+		<description>Wild carpet shrubs with purple leaves that grow in boiling forests. Shrubs take a long time to grow, but are very resistant.</description>
 		<statBases>
 			<MaxHitPoints>120</MaxHitPoints>
 			<Flammability>0.6</Flammability>
@@ -206,7 +206,7 @@
 	<ThingDef ParentName="PlantBase">
 		<defName>RG_Edaku</defName>
 		<label>edaku</label>
-		<description>A delicious yellow mushroom that glows and growing in clusters. It grows exclusively in boiling forests.</description>
+		<description>A delicious yellow mushroom that glows and grows in clusters. It grows exclusively in boiling forests.</description>
 		<graphicData>
 			<texPath>Things/Plant/Edaku</texPath>
 			<graphicClass>Graphic_Random</graphicClass>
@@ -235,6 +235,12 @@
 			<topWindExposure>0.1</topWindExposure>
 			<purpose>Food</purpose>
 		</plant>
+		<comps>
+			<li Class="CompProperties_Glower">
+				<glowRadius>3</glowRadius>
+				<glowColor>(214,183,84,0)</glowColor>
+			</li>
+		</comps>
 	</ThingDef>
 	<!--=============== Conoid Flower ==============-->
 	<ThingDef ParentName="PlantBase">

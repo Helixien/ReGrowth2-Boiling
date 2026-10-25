@@ -129,7 +129,7 @@
 		<defName>RG_BoilingFoggyRain</defName>
 		<label>foggy boiling rain</label>
 		<isBad>true</isBad>
-		<description>Deals burn damage to people and animalsn reduces accuracy and movement speed.</description>
+		<description>Deals burn damage to people and animals and reduces accuracy and movement speed.</description>
 		<temperatureRange>0~999</temperatureRange>
 		<windSpeedFactor>1.5</windSpeedFactor>
 		<favorability>Neutral</favorability>
@@ -187,9 +187,9 @@
 	<!--=============== Boiling Thunderstorm ==============-->
 	<WeatherDef>
 		<defName>RG_BoilingRainyThunderstorm</defName>
-		<label>rainy thunderstorm</label>
+		<label>boiling thunderstorm</label>
 		<isBad>true</isBad>
-		<description>The lightning will start fires, but the boiling rain will put it out. The boiling rain also deals burn damage to people and animals, reduces movement speed and shooting accuracy.</description>
+		<description>The lightning will start fires, but the boiling rain will put them out. The boiling rain also deals burn damage to people and animals and reduces movement speed and shooting accuracy.</description>
 		<temperatureRange>0~999</temperatureRange>
 		<windSpeedFactor>1.5</windSpeedFactor>
 		<windSpeedOffset>1.25</windSpeedOffset>

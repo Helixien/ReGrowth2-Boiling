@@ -41,5 +41,11 @@
 			<topWindExposure>0.1</topWindExposure>
 			<purpose>Food</purpose>
 		</plant>
+		<comps>
+			<li Class="CompProperties_Glower">
+				<glowRadius>3</glowRadius>
+				<glowColor>(214,183,84,0)</glowColor>
+			</li>
+		</comps>
 	</ThingDef>
 </Defs>

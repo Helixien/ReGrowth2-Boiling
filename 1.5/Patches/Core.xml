@@ -11,26 +11,4 @@
 			</li>
 		</operations>
 	</Operation>
-	<!-- ================ Vanilla Fishing Expanded ================ -->
-	<Operation Class="PatchOperationFindMod">
-		<mods>
-			<li>Vanilla Fishing Expanded</li>
-		</mods>
-		<match Class="PatchOperationSequence">
-			<operations>
-<!--				<li Class="PatchOperationAdd">
-					<xpath>/Defs/VCE_Fishing.BiomeTempDef[defName="RG_BiomeHotSprings"]/biomes</xpath>
-					<value>
-						<li>RG_BoilingForest</li>
-					</value>
-				</li>-->
-				<li Class="PatchOperationAdd">
-					<xpath>/Defs/VCE_Fishing.BiomeTempDef[defName="VCEF_BiomeWarm"]/biomes</xpath>
-					<value>
-						<li>RG_BoilingForest</li>
-					</value>
-				</li>
-			</operations>
-		</match>
-	</Operation>
 </Patch>

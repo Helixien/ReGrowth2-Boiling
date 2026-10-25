@@ -3,7 +3,7 @@
 	<ThingDef ParentName="AnimalThingBase">
 		<defName>RG_Owlbeast</defName>
 		<label>owlbeast</label>
-		<description>A huge omnivorous genetically engineered mammal adapted for temperate climates, having been created by combining the DNA of a common grizzly bear and owl. It is nocturnal in nature and has wings on its back that are too small for it to support body weight for flight. \n\nWhile their usual diet consists of fish, berries, honey, and scavenged meat, the owlbeast is capable of using its massive strength and deadly claws and sharp beak to kill live prey. They are nocturnal and sometimes communicate with normal owls.</description>
+		<description>A huge, omnivorous mammal genetically engineered by combining the DNA of a common grizzly bear and an owl. Adapted to temperate climates, the owlbeast has wings on its back that are too small to support its weight in flight.\n\nIts usual diet consists of fish, berries, honey, and scavenged meat, but it can use its massive strength, deadly claws, and sharp beak to kill live prey. It is nocturnal and sometimes communicates with normal owls. Its natural regenerative ability allows it to heal wounds rapidly.</description>
 		<devNote>warg-1</devNote>
 		<statBases>
 			<MoveSpeed>4.8</MoveSpeed>
