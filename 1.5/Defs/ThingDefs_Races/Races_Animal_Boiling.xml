@@ -124,6 +124,7 @@
 		</race>
 		<comps>
 			<li Class="CompProperties_EggLayer">
+				<eggUnfertilizedDef>RG_EggOwlbeastUnfertilized</eggUnfertilizedDef>
 				<eggFertilizedDef>RG_EggOwlbeastFertilized</eggFertilizedDef>
 				<eggFertilizationCountMax>1</eggFertilizationCountMax>
 				<eggLayIntervalDays>3.33</eggLayIntervalDays>

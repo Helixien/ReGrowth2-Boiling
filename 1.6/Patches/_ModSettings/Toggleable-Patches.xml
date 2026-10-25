@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+	<!-- ================ Toggle boiling rain damage================ -->
+	<Operation Class="ModSettingsFramework.PatchOperationModOption">
+		<defaultValue>True</defaultValue>
+		<label>Toggle boiling rain damage</label>
+		<id>RG_ToggleBoilingRainDamage</id>
+		<category>RG_BoilingSettings</category>
+		<order>1</order>
+		<operations>
+			<li Class="PatchOperationAdd">
+				<xpath>/Defs/WeatherDef[defName = "RG_BoilingDrizzle"]/modExtensions</xpath>
+				<value>
+					<li Class="VEF.Weathers.WeatherEffectsExtension">
+						<ticksInterval>400~700</ticksInterval>
+						<killsPlants>false</killsPlants>
+						<damageToApply>Burn</damageToApply>
+						<damageRange>0.1~0.3</damageRange>
+						<percentOfPawnsToDealDamage>0.1</percentOfPawnsToDealDamage>
+						<activeOnWeatherPerceived>RG_BoilingDrizzle</activeOnWeatherPerceived>
+						<worksOnNonFleshPawns>false</worksOnNonFleshPawns>
+					</li>
+				</value>
+			</li>
+			<li Class="PatchOperationAdd">
+				<xpath>/Defs/WeatherDef[defName = "RG_BoilingDrizzle"]/overlayClasses</xpath>
+				<value>
+					<li>VEF.Weathers.WeatherOverlay_Effects</li>
+				</value>
+			</li>
+			<li Class="PatchOperationAdd">
+				<xpath>/Defs/WeatherDef[defName = "RG_BoilingRain"]/modExtensions</xpath>
+				<value>
+					<li Class="VEF.Weathers.WeatherEffectsExtension">
+						<ticksInterval>300~600</ticksInterval>
+						<killsPlants>false</killsPlants>
+						<damageToApply>Burn</damageToApply>
+						<damageRange>0.1~0.5</damageRange>
+						<percentOfPawnsToDealDamage>0.1</percentOfPawnsToDealDamage>
+						<activeOnWeatherPerceived>RG_BoilingRain</activeOnWeatherPerceived>
+						<worksOnNonFleshPawns>false</worksOnNonFleshPawns>
+					</li>
+				</value>
+			</li>
+			<li Class="PatchOperationAdd">
+				<xpath>/Defs/WeatherDef[defName = "RG_BoilingRain"]/overlayClasses</xpath>
+				<value>
+					<li>VEF.Weathers.WeatherOverlay_Effects</li>
+				</value>
+			</li>
+			<li Class="PatchOperationAdd">
+				<xpath>/Defs/WeatherDef[defName = "RG_BoilingFoggyRain"]/modExtensions</xpath>
+				<value>
+					<li Class="VEF.Weathers.WeatherEffectsExtension">
+						<ticksInterval>300~600</ticksInterval>
+						<killsPlants>false</killsPlants>
+						<damageToApply>Burn</damageToApply>
+						<damageRange>0.1~0.5</damageRange>
+						<percentOfPawnsToDealDamage>0.1</percentOfPawnsToDealDamage>
+						<activeOnWeatherPerceived>RG_BoilingFoggyRain</activeOnWeatherPerceived>
+						<worksOnNonFleshPawns>false</worksOnNonFleshPawns>
+					</li>
+				</value>
+			</li>
+			<li Class="PatchOperationAdd">
+				<xpath>/Defs/WeatherDef[defName = "RG_BoilingFoggyRain"]/overlayClasses</xpath>
+				<value>
+					<li>VEF.Weathers.WeatherOverlay_Effects</li>
+				</value>
+			</li>
+			<li Class="PatchOperationAdd">
+				<xpath>/Defs/WeatherDef[defName = "RG_BoilingRainyThunderstorm"]/modExtensions</xpath>
+				<value>
+					<li Class="VEF.Weathers.WeatherEffectsExtension">
+						<ticksInterval>200~500</ticksInterval>
+						<killsPlants>false</killsPlants>
+						<damageToApply>Burn</damageToApply>
+						<damageRange>0.3~0.9</damageRange>
+						<percentOfPawnsToDealDamage>0.1</percentOfPawnsToDealDamage>
+						<activeOnWeatherPerceived>RG_BoilingRainyThunderstorm</activeOnWeatherPerceived>
+						<worksOnNonFleshPawns>false</worksOnNonFleshPawns>
+					</li>
+				</value>
+			</li>
+			<li Class="PatchOperationAdd">
+				<xpath>/Defs/WeatherDef[defName = "RG_BoilingRainyThunderstorm"]/overlayClasses</xpath>
+				<value>
+					<li>VEF.Weathers.WeatherOverlay_Effects</li>
+				</value>
+			</li>
+		</operations>
+	</Operation>
+</Patch>
