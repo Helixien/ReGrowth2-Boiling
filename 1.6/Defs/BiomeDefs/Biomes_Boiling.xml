@@ -175,6 +175,10 @@
 			<Wolf_Timber>0.05</Wolf_Timber>
 			<Cougar>0.02</Cougar>
 			<Lynx>0.05</Lynx>
+			<Heron MayRequire="Ludeon.RimWorld.Odyssey">0.2</Heron>
+			<Swan MayRequire="Ludeon.RimWorld.Odyssey">0.1</Swan>
+			<Sparrow MayRequire="Ludeon.RimWorld.Odyssey">0.5</Sparrow>
+			<Crow MayRequire="Ludeon.RimWorld.Odyssey">0.5</Crow>
 		</wildAnimals>
 		<pollutionWildAnimals MayRequire="Ludeon.RimWorld.Biotech">
 			<Toxalope MayRequire="Ludeon.RimWorld.Biotech">0.4</Toxalope>
@@ -188,6 +192,11 @@
 			<Raccoon>0.25</Raccoon>
 			<Warg>0.05</Warg>
 		</pollutionWildAnimals>
+		<coastalWildAnimals>
+			<Walrus MayRequire="Ludeon.RimWorld.Odyssey">0.1</Walrus>
+			<SeaLion MayRequire="Ludeon.RimWorld.Odyssey">0.1</SeaLion>
+			<Otter MayRequire="Ludeon.RimWorld.Odyssey">0.1</Otter>
+		</coastalWildAnimals>
 		<allowedPackAnimals>
 			<li>Muffalo</li>
 			<li>Alpaca</li>

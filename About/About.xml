@@ -36,6 +36,7 @@ ReGrowth is designed to be as lightweight as possible, adding the minimum of new
 		<li>Ludeon.RimWorld.Odyssey</li>
 		<li>OskarPotocki.VanillaFactionsExpanded.Core</li>
 		<li>ReGrowth.BOTR.Core</li>
+		<li>VanillaExpanded.VExplorationE</li>
 	</loadAfter>
 	<loadBefore>
 		<li>VanillaExpanded.VPlantsE</li>

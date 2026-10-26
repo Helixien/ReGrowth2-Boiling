@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+	<Operation Class="PatchOperationSequence">
+		<operations>
+			<li Class="PatchOperationConditional">
+				<xpath>/Defs/TileMutatorDef[defName="VEE_DetachedIceberg" or defName="VEE_IceAndFire" or defName="VEE_DryRiver" or defName="VEE_MangroveTerrain" or defName="VEE_BurnedForest" or defName="VEE_AuburnTree_Oaks" or defName="VEE_AuburnTree_Poplars" or defName="VEE_AuburnTree_Maples" or defName="VEE_AuburnTree_Birches"]/biomeWhitelist[not(li="RG_BoilingForest")]</xpath>
+				<match Class="PatchOperationAdd">
+					<xpath>/Defs/TileMutatorDef[defName="VEE_DetachedIceberg" or defName="VEE_IceAndFire" or defName="VEE_DryRiver" or defName="VEE_MangroveTerrain" or defName="VEE_BurnedForest" or defName="VEE_AuburnTree_Oaks" or defName="VEE_AuburnTree_Poplars" or defName="VEE_AuburnTree_Maples" or defName="VEE_AuburnTree_Birches"]/biomeWhitelist[not(li="RG_BoilingForest")]</xpath>
+					<value>
+						<li>RG_BoilingForest</li>
+					</value>
+				</match>
+			</li>
+			<li Class="PatchOperationConditional">
+				<xpath>/Defs/TileMutatorDef[defName="VEE_NocturnalFauna"]/biomeWhitelist[not(li="RG_BoilingForest")]</xpath>
+				<match Class="PatchOperationAdd">
+					<xpath>/Defs/TileMutatorDef[defName="VEE_NocturnalFauna"]/biomeWhitelist[not(li="RG_BoilingForest")]</xpath>
+					<value>
+						<li>RG_BoilingForest</li>
+					</value>
+				</match>
+			</li>
+			<li Class="PatchOperationConditional">
+				<xpath>/Defs/TileMutatorDef[defName="VEE_VenomousEcosystem" and not(biomeBlacklist)]</xpath>
+				<match Class="PatchOperationAdd">
+					<xpath>/Defs/TileMutatorDef[defName="VEE_VenomousEcosystem" and not(biomeBlacklist)]</xpath>
+					<value>
+						<biomeBlacklist/>
+					</value>
+				</match>
+			</li>
+			<li Class="PatchOperationConditional">
+				<xpath>/Defs/TileMutatorDef[defName="VEE_VenomousEcosystem"]/biomeBlacklist[not(li="RG_BoilingForest")]</xpath>
+				<match Class="PatchOperationAdd">
+					<xpath>/Defs/TileMutatorDef[defName="VEE_VenomousEcosystem"]/biomeBlacklist[not(li="RG_BoilingForest")]</xpath>
+					<value>
+						<li>RG_BoilingForest</li>
+					</value>
+				</match>
+			</li>
+			<li Class="PatchOperationConditional">
+				<xpath>/Defs/TileMutatorDef[defName="VEE_WildSucculents"]/biomeBlacklist[not(li="RG_BoilingForest")]</xpath>
+				<match Class="PatchOperationAdd">
+					<xpath>/Defs/TileMutatorDef[defName="VEE_WildSucculents"]/biomeBlacklist[not(li="RG_BoilingForest")]</xpath>
+					<value>
+						<li>RG_BoilingForest</li>
+					</value>
+				</match>
+			</li>
+		</operations>
+	</Operation>
+</Patch>
