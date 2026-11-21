@@ -88,6 +88,43 @@
 					<li>VEF.Weathers.WeatherOverlay_Effects</li>
 				</value>
 			</li>
+			<li Class="PatchOperationReplace">
+				<xpath>/Defs/WeatherDef[defName = "RG_BoilingDrizzle"]/description</xpath>
+				<value>
+					<description>Very fine but prominent boiling rain which makes people and animals suffer from light burn damage, slightly reduces ranged weapon accuracy and movement speed.</description>
+				</value>
+			</li>
+			<li Class="PatchOperationReplace">
+				<xpath>/Defs/WeatherDef[defName = "RG_BoilingRain"]/description</xpath>
+				<value>
+					<description>Boiling Rain makes people and animals suffer from burn damage, reduces the accuracy of ranged weapons, extinguishes fire, and slows people down.</description>
+				</value>
+			</li>
+			<li Class="PatchOperationReplace">
+				<xpath>/Defs/WeatherDef[defName = "RG_BoilingFoggyRain"]/description</xpath>
+				<value>
+					<description>Deals burn damage to people and animals and reduces accuracy and movement speed.</description>
+				</value>
+			</li>
+			<li Class="PatchOperationReplace">
+				<xpath>/Defs/WeatherDef[defName = "RG_BoilingRainyThunderstorm"]/description</xpath>
+				<value>
+					<description>The lightning will start fires, but the boiling rain will put them out. The boiling rain also deals burn damage to people and animals and reduces movement speed and shooting accuracy.</description>
+				</value>
+			</li>
+		</operations>
+	</Operation>
+	<Operation Class="ModSettingsFramework.PatchOperationModOption">
+		<defaultValue>False</defaultValue>
+		<label>Disable hot spring fog</label>
+		<tooltip>Hide fog from shallow and deep hot springs. Restart RimWorld to apply this change.</tooltip>
+		<id>RG_DisableHotspringMotes</id>
+		<category>RG_BoilingSettings</category>
+		<order>2</order>
+		<operations>
+			<li Class="PatchOperationRemove">
+				<xpath>/Defs/VEF.Maps.ActiveTerrainDef[defName="RG_HotSpring" or defName="RG_HotSpringDeep"]/terrainComps/li[@Class="VEF.Maps.TerrainCompProperties_MoteSpawner" and moteDef="RG_Mote_WaterFog"]</xpath>
+			</li>
 		</operations>
 	</Operation>
 </Patch>
