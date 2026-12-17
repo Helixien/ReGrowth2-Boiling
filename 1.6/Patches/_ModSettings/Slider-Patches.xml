@@ -1,25 +1,39 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Patch>
-	<!-- ================ Boiling weather fog mote size ================ -->
+	<!-- Both original sliders used 0.5 for normal rain. Convert that baseline to 1x. -->
+	<Operation Class="ReGrowthCore.PatchOperationMigrateSlider">
+		<packageId>ReGrowth.BOTR.BoilingForest</packageId>
+		<legacyId>RG_BoilingRainFogSplashesSize</legacyId>
+		<id>RG_BoilingSmokeSizeMultiplier</id>
+		<scale>2</scale>
+		<range>0~3</range>
+	</Operation>
+	<Operation Class="ReGrowthCore.PatchOperationMigrateSlider">
+		<packageId>ReGrowth.BOTR.BoilingForest</packageId>
+		<legacyId>RG_BoilingRainFogSpawnRate</legacyId>
+		<id>RG_BoilingSmokeRateMultiplier</id>
+		<scale>2</scale>
+		<range>0~2</range>
+	</Operation>
+
 	<Operation Class="ModSettingsFramework.PatchOperationSliderFloat">
-		<label>Tweak boiling rain smoke splashes size</label>
-		<tooltip>Adjust the boiling rain smoke splashes size</tooltip>
-		<id>RG_BoilingRainFogSplashesSize</id>
+		<label>Smoke size multiplier</label>
+		<tooltip>Scales the size of smoke puffs in all boiling rain. 1× uses each weather's default size. 0 turns smoke off. Restart the game to apply changes.</tooltip>
+		<id>RG_BoilingSmokeSizeMultiplier</id>
 		<category>RG_BoilingSettings</category>
 		<order>10</order>
-		<xpath>Defs/WeatherDef[defName="RG_BoilingRain" or defName="RG_BoilingDrizzle" or defName="RG_BoilingFoggyRain" or defName="RG_BoilingRainyThunderstorm"]/modExtensions/li[@Class="ReGrowthCore.WeatherExtension_FogMotes"]/fogSize</xpath>
+		<xpath>Defs/ReGrowthCore.FogMoteSettingsDef[defName="RG_BoilingSmoke"]/sizeMultiplier</xpath>
 		<range>0~3</range>
-		<defaultValue>0.5</defaultValue>
+		<defaultValue>1</defaultValue>
 	</Operation>
-	<!-- ================ Boiling weather fog spawn rate ================ -->
 	<Operation Class="ModSettingsFramework.PatchOperationSliderFloat">
-		<label>Tweak boiling rain smoke spawn rate</label>
-		<tooltip>Adjust the boiling rain smoke splashes spawn rate</tooltip>
-		<id>RG_BoilingRainFogSpawnRate</id>
+		<label>Smoke rate multiplier</label>
+		<tooltip>Scales how often smoke appears in all boiling rain. 1× uses each weather's default chance, up to 100% per tick. 0 turns smoke off. Restart the game to apply changes.</tooltip>
+		<id>RG_BoilingSmokeRateMultiplier</id>
 		<category>RG_BoilingSettings</category>
 		<order>20</order>
-		<xpath>Defs/WeatherDef[defName="RG_BoilingRain" or defName="RG_BoilingDrizzle" or defName="RG_BoilingFoggyRain" or defName="RG_BoilingRainyThunderstorm"]/modExtensions/li[@Class="ReGrowthCore.WeatherExtension_FogMotes"]/fogSpawnRate</xpath>
-		<range>0~3</range>
-		<defaultValue>0.5</defaultValue>
+		<xpath>Defs/ReGrowthCore.FogMoteSettingsDef[defName="RG_BoilingSmoke"]/spawnRateMultiplier</xpath>
+		<range>0~2</range>
+		<defaultValue>1</defaultValue>
 	</Operation>
 </Patch>

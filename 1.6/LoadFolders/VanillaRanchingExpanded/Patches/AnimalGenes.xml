@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/ThingDef[defName="RG_Owlbeast" or defName="RG_EggOwlbeastFertilized"]/comps[not(li[@Class="VEF.AnimalGenes.CompProperties_AnimalGenes"])]</xpath>
+		<success>Always</success>
+		<value>
+			<li Class="VEF.AnimalGenes.CompProperties_AnimalGenes"/>
+		</value>
+	</Operation>
+
+	<!-- Preserve each hatchling's genes when fertilized egg stacks merge or split. -->
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/ThingDef[defName="RG_EggOwlbeastFertilized"]/comps[not(li[@Class="VanillaRanchingExpanded.CompProperties_GroupedEggGenes"])]</xpath>
+		<success>Always</success>
+		<value>
+			<li Class="VanillaRanchingExpanded.CompProperties_GroupedEggGenes"/>
+		</value>
+	</Operation>
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/ThingDef[defName="RG_EggOwlbeastFertilized" and not(inspectorTabs)]</xpath>
+		<success>Always</success>
+		<value>
+			<inspectorTabs/>
+		</value>
+	</Operation>
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/ThingDef[defName="RG_EggOwlbeastFertilized"]/inspectorTabs[not(li="VEF.AnimalGenes.ITab_AnimalGenes")]</xpath>
+		<success>Always</success>
+		<value>
+			<li>VEF.AnimalGenes.ITab_AnimalGenes</li>
+		</value>
+	</Operation>
+</Patch>

@@ -14,5 +14,6 @@
 		<li>1.6</li>
 		<li IfModActive="DankPyon.Medieval.Overhaul">1.6/LoadFolders/Medieval Overhaul</li>
 		<li IfModActive="VanillaExpanded.VExplorationE">1.6/LoadFolders/Vanilla Landmarks Expanded</li>
+		<li IfModActive="vanillaexpanded.ranching">1.6/LoadFolders/VanillaRanchingExpanded</li>
 	</v1.7>
 </loadFolders>

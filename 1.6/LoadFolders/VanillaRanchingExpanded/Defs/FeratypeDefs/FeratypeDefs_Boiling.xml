@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<VEF.AnimalGenes.FeratypeDef>
+		<defName>RG_Owlbeast</defName>
+		<label>owlbeast</label>
+		<description>A clever omnivore with a hearty appetite. Owlbeasts heal quickly and can learn complex tasks. A mated female typically lays three eggs at a time.</description>
+		<feratypeFamily>RG_Owlbeasts</feratypeFamily>
+		<race>RG_Owlbeast</race>
+		<iconPath>Things/Pawn/Animal/RG_Owlbeast/Owlbeast_east</iconPath>
+		<animalGenes>
+			<li>VRE_AverageVitality</li>
+			<li>VRE_AverageSpeed</li>
+			<li>VRE_AverageSize</li>
+			<li>VRE_AverageCleanliness</li>
+			<li>VRE_AverageWildness</li>
+			<li>VRE_FastMetabolism</li>
+			<li>VRE_AverageBuild</li>
+			<li>VRE_AdvancedIntelligence</li>
+			<li>VRE_SparseEggYield</li>
+		</animalGenes>
+	</VEF.AnimalGenes.FeratypeDef>
+</Defs>

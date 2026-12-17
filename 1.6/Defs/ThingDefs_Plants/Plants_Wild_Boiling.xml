@@ -11,9 +11,6 @@
 		<graphicData>
 			<texPath>Things/Plant/BoilingGrass</texPath>
 		</graphicData>
-		<plant>
-			<leaflessGraphicPath>Things/Plant/Grass_Leafless</leaflessGraphicPath>
-		</plant>
 	</ThingDef>
 	<ThingDef ParentName="RG_TallGrassBase">
 		<defName>RG_Plant_TallBoilingGrass</defName>
@@ -85,7 +82,7 @@
 			<fertilityMin>0.05</fertilityMin>
 			<fertilitySensitivity>0</fertilitySensitivity>
 			<growDays>4</growDays>
-			<leaflessGraphicPath>Things/Plant/Moss_Leafless</leaflessGraphicPath>
+			<leaflessGraphicPath>Things/Plant/_Leafless/RG_Moss_Leafless</leaflessGraphicPath>
 			<harvestWork>60</harvestWork>
 			<maxMeshCount>9</maxMeshCount>
 			<visualSizeRange>0.4~0.6</visualSizeRange>
@@ -112,7 +109,7 @@
 		</plant>
 	</ThingDef>
 	<!--=============== Boilberry Bush ==============-->
-	<ThingDef ParentName="PlantBase">
+	<ThingDef ParentName="PlantBase" Name="RG_Plant_Boilberry">
 		<defName>RG_Plant_Boilberry</defName>
 		<label>boilberry bush</label>
 		<description>A bushy wild plant which yields delicious yellow berries that have a warm feel to them. Berries can be cooked, but they're also good to eat even when raw.</description>

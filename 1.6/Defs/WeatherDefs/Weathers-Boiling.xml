@@ -1,5 +1,11 @@
 ﻿<?xml version="1.0" encoding="utf-8" ?>
 <Defs>
+	<ReGrowthCore.FogMoteSettingsDef>
+		<defName>RG_BoilingSmoke</defName>
+		<sizeMultiplier>1</sizeMultiplier>
+		<spawnRateMultiplier>1</spawnRateMultiplier>
+	</ReGrowthCore.FogMoteSettingsDef>
+
 	<!--=============== Boiling Drizzle ==============-->
 	<WeatherDef>
 		<defName>RG_BoilingDrizzle</defName>
@@ -18,6 +24,7 @@
 		</ambientSounds>
 		<overlayClasses>
 			<li>ReGrowthCore.WeatherOverlay_Custom</li>
+			<li>ReGrowthCore.WeatherOverlay_FogMotes</li>
 		</overlayClasses>
 		<commonalityRainfallFactor>
 			<points>
@@ -60,8 +67,9 @@
 				<worldPanDir2>(-0.24, -1)</worldPanDir2>
 			</li>
 			<li Class="ReGrowthCore.WeatherExtension_FogMotes">
-				<fogSize>0.5</fogSize>
-				<fogSpawnRate>0.5</fogSpawnRate>
+				<settings>RG_BoilingSmoke</settings>
+				<fogSize>0.3</fogSize>
+				<fogSpawnRate>0.15</fogSpawnRate>
 			</li>
 		</modExtensions>
 	</WeatherDef>
@@ -119,6 +127,7 @@
 		</skyColorsNightMid>
 		<modExtensions>
 			<li Class="ReGrowthCore.WeatherExtension_FogMotes">
+				<settings>RG_BoilingSmoke</settings>
 				<fogSize>0.5</fogSize>
 				<fogSpawnRate>0.5</fogSpawnRate>
 			</li>
@@ -145,6 +154,7 @@
 		<overlayClasses>
 			<li>WeatherOverlay_Fog</li>
 			<li>WeatherOverlay_Rain</li>
+			<li>ReGrowthCore.WeatherOverlay_FogMotes</li>
 		</overlayClasses>
 		<commonalityRainfallFactor>
 			<points>
@@ -179,8 +189,9 @@
 		</skyColorsNightMid>
 		<modExtensions>
 			<li Class="ReGrowthCore.WeatherExtension_FogMotes">
+				<settings>RG_BoilingSmoke</settings>
 				<fogSize>0.5</fogSize>
-				<fogSpawnRate>0.5</fogSpawnRate>
+				<fogSpawnRate>0.35</fogSpawnRate>
 			</li>
 		</modExtensions>
 	</WeatherDef>
@@ -216,6 +227,7 @@
 		</eventMakers>
 		<overlayClasses>
 			<li>WeatherOverlay_Rain</li>
+			<li>ReGrowthCore.WeatherOverlay_FogMotes</li>
 		</overlayClasses>
 		<commonalityRainfallFactor>
 			<points>
@@ -251,8 +263,9 @@
 		</skyColorsNightMid>
 		<modExtensions>
 			<li Class="ReGrowthCore.WeatherExtension_FogMotes">
-				<fogSize>0.5</fogSize>
-				<fogSpawnRate>0.5</fogSpawnRate>
+				<settings>RG_BoilingSmoke</settings>
+				<fogSize>0.65</fogSize>
+				<fogSpawnRate>0.75</fogSpawnRate>
 			</li>
 		</modExtensions>
 	</WeatherDef>

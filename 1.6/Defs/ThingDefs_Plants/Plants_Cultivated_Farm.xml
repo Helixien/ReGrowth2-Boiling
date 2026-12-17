@@ -3,7 +3,7 @@
 	<ThingDef ParentName="PlantBase">
 		<defName>RG_Plant_Edaku</defName>
 		<label>edaku</label>
-		<description>A yellow and delicious mushroom growing in clusters. It grows exclusively in boiling forests.</description>
+		<description>A delicious yellow mushroom that glows and grows in clusters. Native to boiling forests, it can also be cultivated elsewhere.</description>
 		<graphicData>
 			<texPath>Things/Plant/Edaku</texPath>
 			<graphicClass>Graphic_Random</graphicClass>
@@ -19,7 +19,6 @@
 		<pathCost>5</pathCost>
 		<ingestible/>
 		<plant>
-			<mustBeWildToSow>true</mustBeWildToSow>
 			<sowTags>
 				<li>Ground</li>
 				<li>Hydroponic</li>
@@ -40,6 +39,7 @@
 			<visualSizeRange>0.4~0.6</visualSizeRange>
 			<topWindExposure>0.1</topWindExposure>
 			<purpose>Food</purpose>
+			<humanFoodPlant>true</humanFoodPlant>
 		</plant>
 		<comps>
 			<li Class="CompProperties_Glower">
@@ -47,5 +47,19 @@
 				<glowColor>(214,183,84,0)</glowColor>
 			</li>
 		</comps>
+	</ThingDef>
+	<ThingDef ParentName="RG_Plant_Boilberry">
+		<defName>RG_Plant_BoilberryCultivated</defName>
+		<description>A cultivated bush that produces yellow berries with a pleasant warmth. The berries can be eaten raw or cooked.</description>
+		<plant>
+			<sowTags>
+				<li>Ground</li>
+			</sowTags>
+			<sowResearchPrerequisites>
+				<li>RG_BerryCultivation</li>
+			</sowResearchPrerequisites>
+			<sowMinSkill>5</sowMinSkill>
+			<humanFoodPlant>true</humanFoodPlant>
+		</plant>
 	</ThingDef>
 </Defs>

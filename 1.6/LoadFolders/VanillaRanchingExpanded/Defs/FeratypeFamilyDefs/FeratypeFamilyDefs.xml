@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<VEF.AnimalGenes.FeratypeFamilyDef>
+		<defName>RG_Owlbeasts</defName>
+		<label>owlbeasts</label>
+		<description>Nocturnal predators bred from grizzly bears and owls. Their wings are too small for flight, but their powerful claws and sharp beaks make them formidable hunters.</description>
+	</VEF.AnimalGenes.FeratypeFamilyDef>
+</Defs>
