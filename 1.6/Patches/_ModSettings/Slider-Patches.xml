@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Patch>
-	<!-- Both original sliders used 0.5 for normal rain. Convert that baseline to 1x. -->
 	<Operation Class="ReGrowthCore.PatchOperationMigrateSlider">
 		<packageId>ReGrowth.BOTR.BoilingForest</packageId>
 		<legacyId>RG_BoilingRainFogSplashesSize</legacyId>

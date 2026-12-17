@@ -8,7 +8,6 @@
 		</value>
 	</Operation>
 
-	<!-- Preserve each hatchling's genes when fertilized egg stacks merge or split. -->
 	<Operation Class="PatchOperationAdd">
 		<xpath>Defs/ThingDef[defName="RG_EggOwlbeastFertilized"]/comps[not(li[@Class="VanillaRanchingExpanded.CompProperties_GroupedEggGenes"])]</xpath>
 		<success>Always</success>
