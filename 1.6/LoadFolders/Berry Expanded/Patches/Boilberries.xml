@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/RecipeDef[
+			defName="BDBE_MakeBerryJuice" or defName="BDBE_MakeBerryJuiceBulk" or
+			defName="BDBE_MakeBerryJam" or defName="BDBE_MakeBerryJamBulk" or
+			defName="BDBE_MakeBerryMush"
+		]/*[self::ingredients or self::fixedIngredientFilter]//thingDefs[li="RawBerries" and not(li="RG_RawBoilberries")]</xpath>
+		<success>Always</success>
+		<value>
+			<li>RG_RawBoilberries</li>
+		</value>
+	</Operation>
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/ProcessorFramework.ProcessDef[
+			defName="BDBE_BerryJam" or defName="BDBE_Raisin" or defName="BDBE_RaisinIndustrial"
+		]/ingredientFilter/thingDefs[li="RawBerries" and not(li="RG_RawBoilberries")]</xpath>
+		<success>Always</success>
+		<value>
+			<li>RG_RawBoilberries</li>
+		</value>
+	</Operation>
+</Patch>

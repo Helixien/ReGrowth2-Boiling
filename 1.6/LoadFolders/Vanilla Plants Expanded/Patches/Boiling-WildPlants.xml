@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+	<Operation Class="PatchOperationAdd">
+		<xpath>/Defs/BiomeDef[defName="RG_BoilingForest"]/wildPlants[
+			not(VCE_PlumTree) and /Defs/ThingDef[defName="VCE_PlumTree" and not(plant/wildBiomes/RG_BoilingForest)]
+		]</xpath>
+		<success>Always</success>
+		<value>
+			<VCE_PlumTree>0.01</VCE_PlumTree>
+		</value>
+	</Operation>
+	<Operation Class="PatchOperationAdd">
+		<xpath>/Defs/BiomeDef[defName="RG_BoilingForest"]/wildPlants[
+			not(VCE_PearTree) and /Defs/ThingDef[defName="VCE_PearTree" and not(plant/wildBiomes/RG_BoilingForest)]
+		]</xpath>
+		<success>Always</success>
+		<value>
+			<VCE_PearTree>0.01</VCE_PearTree>
+		</value>
+	</Operation>
+</Patch>
